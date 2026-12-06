@@ -2,19 +2,19 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v7.4.59**
+**Bản hiện tại: v7.4.60**
 
-## Tải bộ cài đầy đủ — 7.4.59
+## Tải bộ cài đầy đủ — 7.4.60
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.59.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.59/Telegram50Setup-Release-x64-7.4.59.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-7.4.59.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.59/Telegram50-Release-x64-7.4.59.zip) |
-| Mã nguồn — ZIP | [Telegram50-source-7.4.59.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.59/Telegram50-source-7.4.59.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.59/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.59/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.60.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.60/Telegram50Setup-Release-x64-7.4.60.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-7.4.60.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.60/Telegram50-Release-x64-7.4.60.zip) |
+| Mã nguồn — ZIP | [Telegram50-source-7.4.60.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.60/Telegram50-source-7.4.60.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.60/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.60/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -22,9 +22,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.59](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.59)** | Đang cung cấp qua auto update. Đọc được SỐ LƯỢNG không có dấu hai chấm. |
+| **[7.4.60](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.60)** | Đang cung cấp qua auto update. Tên TamGram, icon mới, kích hoạt theo máy (vĩnh viễn hoặc dùng thử). |
+| [7.4.59](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.59) | Đọc được SỐ LƯỢNG không có dấu hai chấm. |
 | [7.4.58](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.58) | Nhóm ADS khu A/B: cột B chọn theo mã sale (6A → ADS 6A). |
-| [7.4.57](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.57) | Xóa ghi chú TIME cũ ở G/H trước khi điền, cột I đúng giờ. |
 
 ## Dữ liệu
 
@@ -36,4 +36,4 @@ ZIP source đính kèm mỗi Release chứa mã nguồn tương ứng. Giữ ngu
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004059 / 7.4.59**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004060 / 7.4.60**.
