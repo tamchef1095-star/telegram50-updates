@@ -12,7 +12,6 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 | --- | --- |
 | **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.74.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.74/Telegram50Setup-Release-x64-7.4.74.exe) |
 | Bản portable — ZIP | [Telegram50-Release-x64-7.4.74.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.74/Telegram50-Release-x64-7.4.74.zip) |
-| Mã nguồn — ZIP | [Telegram50-source-7.4.74.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.74/Telegram50-source-7.4.74.zip) |
 | Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.74/SHA256SUMS.txt) |
 | Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.74/VALIDATION.json) |
 
@@ -30,9 +29,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 Dữ liệu của bản tùy biến nằm riêng trong `Telegram50Data`. Không gỡ app hoặc xóa thư mục dữ liệu để cập nhật. Nếu chạy bộ cài thủ công, hãy thoát hẳn Telegram 50 trước. Gói cập nhật chỉ chứa file chương trình, không chứa phiên đăng nhập hay khóa ký riêng.
 
-## Mã nguồn và giấy phép
+## Giấy phép
 
-ZIP source đính kèm mỗi Release chứa mã nguồn tương ứng. Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng không được phát hành.
+Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng không được phát hành.
 
 ## Feed đang dùng
 
