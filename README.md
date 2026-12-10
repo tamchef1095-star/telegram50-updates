@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v7.4.82**
+**Bản hiện tại: v7.4.83**
 
-## Tải bộ cài đầy đủ — 7.4.82
+## Tải bộ cài đầy đủ — 7.4.83
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.82.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.82/Telegram50Setup-Release-x64-7.4.82.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-7.4.82.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.82/Telegram50-Release-x64-7.4.82.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.82/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.82/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.83.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.83/Telegram50Setup-Release-x64-7.4.83.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-7.4.83.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.83/Telegram50-Release-x64-7.4.83.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.83/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.83/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -21,9 +21,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.82](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.82)** | Đang cung cấp qua auto update. Gửi Edit gửi đúng tin anh chọn (nút và chuột phải như nhau); Edit trả bằng link cũng báo; chat có task lên trên. |
+| **[7.4.83](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.83)** | Đang cung cấp qua auto update. Gửi Edit: tin của anh vào đúng chủ đề Edit, không rơi sang chủ đề chung. |
+| [7.4.82](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.82) | Gửi Edit gửi đúng tin anh chọn (nút và chuột phải như nhau); Edit trả bằng link cũng báo; chat có task lên trên. |
 | [7.4.81](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.81) | Gửi Edit mở thẳng khung chat ORDER EDIT, chuyển tiếp nguyên tin chọn, tin của anh nằm dưới. |
-| [7.4.80](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.80) | Tab Sheet gần đầy thì mỗi máy chỉ dọn dấu của mình. |
 
 ## Dữ liệu
 
@@ -35,4 +35,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004082 / 7.4.82**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004083 / 7.4.83**.
