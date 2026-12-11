@@ -21,7 +21,7 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.86](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.86)** | Đang cung cấp qua auto update. Auto không còn nhận đơn chờ mà sale đã xóa; "HUNKA - 1" không nằm dưới đơn nào được tự xóa. |
+| **[7.4.86](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.86)** | Đang cung cấp qua auto update. Auto không còn nhận đơn chờ mà sale đã xóa; tin nhận đơn không nằm dưới đơn nào được tự xóa. |
 | [7.4.85](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.85) | Edit trả video vào đúng đơn (không đoán đơn chưa ai nhận, đủ video trước và sau tin chuyển tiếp đơn); đơn gửi tay cũng hiện ✓ đúng sale; Gửi Edit hiện tên sale. |
 | [7.4.84](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.84) | Edit thả tim hay "1" nhận đúng đơn; app nhận ra thêm kiểu Edit trả; hết báo "Không đối chiếu được dòng đã ghi". |
 
