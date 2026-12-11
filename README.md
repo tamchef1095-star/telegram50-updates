@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v7.4.86**
+**Bản hiện tại: v7.4.87**
 
-## Tải bộ cài đầy đủ — 7.4.86
+## Tải bộ cài đầy đủ — 7.4.87
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.86.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.86/Telegram50Setup-Release-x64-7.4.86.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-7.4.86.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.86/Telegram50-Release-x64-7.4.86.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.86/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.86/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.87.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.87/Telegram50Setup-Release-x64-7.4.87.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-7.4.87.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.87/Telegram50-Release-x64-7.4.87.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.87/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.87/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -21,9 +21,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.86](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.86)** | Đang cung cấp qua auto update. Auto không còn nhận đơn chờ mà sale đã xóa; tin nhận đơn không nằm dưới đơn nào được tự xóa. |
+| **[7.4.87](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.87)** | Đang cung cấp qua auto update. Auto tự điền cột B (khu) từ tên sale ở cột E; ô B có công thức đã hiện khu thì giữ nguyên. |
+| [7.4.86](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.86) | Auto không còn nhận đơn chờ mà sale đã xóa; tin nhận đơn không nằm dưới đơn nào được tự xóa. |
 | [7.4.85](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.85) | Edit trả video vào đúng đơn (không đoán đơn chưa ai nhận, đủ video trước và sau tin chuyển tiếp đơn); đơn gửi tay cũng hiện ✓ đúng sale; Gửi Edit hiện tên sale. |
-| [7.4.84](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.84) | Edit thả tim hay "1" nhận đúng đơn; app nhận ra thêm kiểu Edit trả; hết báo "Không đối chiếu được dòng đã ghi". |
 
 ## Dữ liệu
 
@@ -35,4 +35,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004086 / 7.4.86**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004087 / 7.4.87**.
