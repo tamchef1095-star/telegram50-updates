@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v7.4.101**
+**Bản hiện tại: v7.4.102**
 
-## Tải bộ cài đầy đủ — 7.4.101
+## Tải bộ cài đầy đủ — 7.4.102
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.101.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.101/Telegram50Setup-Release-x64-7.4.101.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-7.4.101.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.101/Telegram50-Release-x64-7.4.101.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.101/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.101/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.102.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.102/Telegram50Setup-Release-x64-7.4.102.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-7.4.102.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.102/Telegram50-Release-x64-7.4.102.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.102/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.102/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -21,9 +21,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.101](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.101)** | Đang cung cấp qua auto update. AUTO TỔNG và báo điểm danh riêng từng nick; dán link chủ đề dễ hơn. |
+| **[7.4.102](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.102)** | Đang cung cấp qua auto update. Báo điểm danh nhận cả nhóm không có chủ đề; chữ TASK dễ đọc hơn. |
+| [7.4.101](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.101) | AUTO TỔNG và báo điểm danh riêng từng nick; dán link chủ đề dễ hơn. |
 | [7.4.100](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.100) | Báo điểm danh với popup đếm ngược và chuông; bộ đếm task mới. |
-| [7.4.99](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.99) | Luôn nhắn riêng sale theo cài đặt nhóm; Telegram không cho gửi mới nhắc trong nhóm. |
 
 ## Dữ liệu
 
@@ -35,4 +35,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004101 / 7.4.101**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004102 / 7.4.102**.
