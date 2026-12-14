@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v7.4.96**
+**Bản hiện tại: v7.4.97**
 
-## Tải bộ cài đầy đủ — 7.4.96
+## Tải bộ cài đầy đủ — 7.4.97
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.96.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.96/Telegram50Setup-Release-x64-7.4.96.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-7.4.96.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.96/Telegram50-Release-x64-7.4.96.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.96/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.96/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.97.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.97/Telegram50Setup-Release-x64-7.4.97.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-7.4.97.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.97/Telegram50-Release-x64-7.4.97.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.97/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.97/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -21,9 +21,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.96](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.96)** | Đang cung cấp qua auto update. Luôn tự gỡ tin nhận khi có người nhận trước; không nhắn riêng sale cho đơn đã thua. |
+| **[7.4.97](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.97)** | Đang cung cấp qua auto update. Thả tim ngay khi nhận; thua đơn thì gỡ tim, tin nhận và tin riêng. |
+| [7.4.96](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.96) | Luôn tự gỡ tin nhận khi có người nhận trước; không nhắn riêng sale cho đơn đã thua. |
 | [7.4.95](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.95) | Nhãn FILE ĐỘC và khóa tải; hỏi kỹ khi tải zip/rar; file không tự tải; sửa Nhắn riêng sale vào Đang chờ nhầm. |
-| [7.4.94](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.94) | Nhắn riêng sale sau khi sale nhắn trước; tạm ngưng khi Telegram giới hạn; chặn nạp DLL lạ. |
 
 ## Dữ liệu
 
@@ -35,4 +35,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004096 / 7.4.96**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004097 / 7.4.97**.
