@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v7.4.106**
+**Bản hiện tại: v7.4.107**
 
-## Tải bộ cài đầy đủ — 7.4.106
+## Tải bộ cài đầy đủ — 7.4.107
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.106.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.106/Telegram50Setup-Release-x64-7.4.106.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-7.4.106.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.106/Telegram50-Release-x64-7.4.106.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.106/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.106/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.107.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.107/Telegram50Setup-Release-x64-7.4.107.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-7.4.107.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.107/Telegram50-Release-x64-7.4.107.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.107/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.107/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -21,9 +21,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.106](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.106)** | Đang cung cấp qua auto update. Sửa lỗi Đơn nhắn riêng tính task nhưng không ghi Sheet. |
-| [7.4.105](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.105) | Thanh TASK luôn xanh cho task đang làm; Đơn nhắn riêng nhận ảnh chắc hơn. |
-| [7.4.104](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.104) | Thêm Đơn nhắn riêng: chụp vùng chat riêng với sale, gửi vào chủ đề, app tính 1 task và tự ghi Sheet. |
+| **[7.4.107](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.107)** | Thẻ task xếp theo giờ nhận và các nút dễ phân biệt. Kết nối lại Google để tiếp tục ghi Sheet. |
+| [7.4.106](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.106) | Khắc phục lỗi ghi Sheet khi nhận đơn trong chat riêng. |
+| [7.4.105](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.105) | Thẻ TASK hiển thị màu theo trạng thái làm việc và chờ. |
 
 ## Dữ liệu
 
@@ -35,4 +35,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004106 / 7.4.106**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004107 / 7.4.107**.
