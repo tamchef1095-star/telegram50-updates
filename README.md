@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v7.4.116**
+**Bản hiện tại: v7.4.117**
 
-## Tải bộ cài đầy đủ — 7.4.116
+## Tải bộ cài đầy đủ — 7.4.117
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.116.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.116/Telegram50Setup-Release-x64-7.4.116.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-7.4.116.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.116/Telegram50-Release-x64-7.4.116.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.116/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.116/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-7.4.117.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.117/Telegram50Setup-Release-x64-7.4.117.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-7.4.117.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.117/Telegram50-Release-x64-7.4.117.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.117/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v7.4.117/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -22,9 +22,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[7.4.116](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.116)** | Đang cung cấp qua auto update. Edit trả không rõ đơn thì hiện thẻ chọn đúng đơn, không tự đoán. |
+| **[7.4.117](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.117)** | Đang cung cấp qua auto update. Edit trả không gắn nhầm đơn; ô Gửi dạng GIF trong hộp gửi video. |
+| [7.4.116](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.116) | Edit trả không rõ đơn thì hiện thẻ chọn đúng đơn, không tự đoán. |
 | [7.4.115](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.115) | Gửi Edit gắn đúng task: nút Edit trên task, hoặc bảng chọn task khi sale có nhiều task. |
-| [7.4.114](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.114) | Thẻ Edit nhóm có Nơi trả đơn có lại 2 nút Trả nhóm và Gửi sale. |
 
 ## Dữ liệu
 
@@ -36,4 +36,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004116 / 7.4.116**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **7004117 / 7.4.117**.
