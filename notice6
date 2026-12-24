@@ -1,1 +1,5 @@
-8000000
+8000001
+- Thanh chat nhanh nổi trên khung chat, không còn dải nền.
+- Mỗi câu có màu và icon riêng: chuột phải vào câu để đổi.
+- Nút cầu vồng trong menu đó mở bảng chọn màu tự do.
+- Icon chỉ hiện trên nút, tin gửi đi vẫn đúng câu mẫu.
