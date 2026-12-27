@@ -1,6 +1,5 @@
-8000006
-- Nhóm có chủ đề con: mở lại app vẫn thấy task trong đúng chủ đề.
-- Danh sách task xếp đúng thứ tự từ trên xuống, hộp "Chọn task bàn giao" có thêm số thứ tự.
-- Khung của sale chia 3 phần: Edit đã trả, Cần làm, Đang ở Edit. Mỗi đơn chỉ một thẻ.
-- Edit trả video chưa rõ của đơn nào: thêm nút "✕ Bỏ", bấm "Lấy lại" nếu bỏ nhầm.
-- Bấm thanh TASK trên cùng là danh sách task luôn xổ ra.
+8000007
+- Góc trái thanh trên cùng có ping tới Telegram: xanh là nhanh, vàng là chậm, đỏ là rất chậm. Mất mạng cũng báo tại đây.
+- Chat của sale đang có task nằm ngay dưới các chat ghim, nhóm của đơn đó nằm liền bên dưới, xếp theo số task.
+- Số task hiện trước tên sale, có màu: xanh lá là Edit đã trả, cam là đang làm, tím là đang ở Edit, xám là đang chờ, đỏ là cần kiểm tra.
+- Có tin nhắn mới thì các chat này vẫn giữ nguyên chỗ, xong hết task thì về chỗ bình thường.
