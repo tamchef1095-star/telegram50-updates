@@ -1,6 +1,6 @@
-8000005
-- Edit trả video có gắn tên bạn: app báo ngay sau vài giây.
-- Edit đang giữ nhiều đơn mà trả video không ghi rõ của đơn nào: mỗi cụm video là một thẻ riêng, bạn chọn đúng đơn cho từng cụm.
-- Edit gửi nhầm video: bấm dấu X trên video để bỏ khỏi đơn, bấm "Lấy lại" nếu bỏ nhầm.
-- Số thứ tự của task giữ cố định, thẻ Edit luôn cùng số với task của nó.
-- Hủy task: xóa luôn tin nhận đơn và gỡ tim, kể cả đơn nhận bằng tay.
+8000006
+- Nhóm có chủ đề con: mở lại app vẫn thấy task trong đúng chủ đề.
+- Danh sách task xếp đúng thứ tự từ trên xuống, hộp "Chọn task bàn giao" có thêm số thứ tự.
+- Khung của sale chia 3 phần: Edit đã trả, Cần làm, Đang ở Edit. Mỗi đơn chỉ một thẻ.
+- Edit trả video chưa rõ của đơn nào: thêm nút "✕ Bỏ", bấm "Lấy lại" nếu bỏ nhầm.
+- Bấm thanh TASK trên cùng là danh sách task luôn xổ ra.
