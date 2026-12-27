@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v8.0.4**
+**Bản hiện tại: v8.0.5**
 
-## Tải bộ cài đầy đủ — 8.0.4
+## Tải bộ cài đầy đủ — 8.0.5
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-8.0.4.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.4/Telegram50Setup-Release-x64-8.0.4.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-8.0.4.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.4/Telegram50-Release-x64-8.0.4.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.4/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.4/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-8.0.5.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.5/Telegram50Setup-Release-x64-8.0.5.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-8.0.5.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.5/Telegram50-Release-x64-8.0.5.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.5/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.5/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -22,9 +22,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[8.0.4](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.4)** | Đang cung cấp qua auto update. |
+| **[8.0.5](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.5)** | Edit trả video báo ngay, dấu X bỏ video nhầm, số thứ tự task cố định. |
+| [8.0.4](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.4) | Bản cập nhật nhỏ. |
 | [8.0.3](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.3) | Đơn nhắn riêng: cột B trên Sheet tự chọn mục Tin nhắn riêng. |
-| [8.0.2](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.2) | Câu trên thanh chat nhanh và câu trong menu chuột phải là hai danh sách riêng. |
 | [7.4.120](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.120) | Sale xoá đơn thì task tự huỷ; có bản mới app báo ngay. |
 
 ## Dữ liệu
@@ -37,4 +37,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **8000004 / 8.0.4**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **8000005 / 8.0.5**.
