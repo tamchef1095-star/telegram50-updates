@@ -1,1 +1,6 @@
-8000004
+8000005
+- Edit trả video có gắn tên bạn: app báo ngay sau vài giây.
+- Edit đang giữ nhiều đơn mà trả video không ghi rõ của đơn nào: mỗi cụm video là một thẻ riêng, bạn chọn đúng đơn cho từng cụm.
+- Edit gửi nhầm video: bấm dấu X trên video để bỏ khỏi đơn, bấm "Lấy lại" nếu bỏ nhầm.
+- Số thứ tự của task giữ cố định, thẻ Edit luôn cùng số với task của nó.
+- Hủy task: xóa luôn tin nhận đơn và gỡ tim, kể cả đơn nhận bằng tay.
