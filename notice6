@@ -1,4 +1,4 @@
-8000008
-- Số task trước tên sale nay biết nháy: nháy mạnh khi có task mới hoặc Edit vừa trả mà bạn chưa xem, nháy nhẹ khi đang làm hoặc còn video chưa giao. Đang ở Edit hoặc đang chờ sale thì đứng yên.
-- Gửi Edit xong, thẻ task vẫn giữ nguyên. Bên dưới có thẻ Edit nhỏ cùng số, nối bằng mũi tên, xem video và gửi sale ngay tại đó.
-- Task đã báo xong mà còn video của Edit: thẻ Edit hiện to như cũ, ô xanh cạnh giờ trong danh sách chat nháy tới khi giao xong.
+8000009
+- Chat của sale hiện lại ô "N task" như trước, kể cả đơn nhắn riêng, và vẫn có số task trước tên.
+- Nhóm có chủ đề con đang có task: dòng tin nhắn nằm sát trái, không còn bị thụt vào giữa.
+- Số task lúc nháy mạnh luôn đọc được.
