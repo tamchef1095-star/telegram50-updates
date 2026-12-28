@@ -1,5 +1,4 @@
-8000007
-- Góc trái thanh trên cùng có ping tới Telegram: xanh là nhanh, vàng là chậm, đỏ là rất chậm. Mất mạng cũng báo tại đây.
-- Chat của sale đang có task nằm ngay dưới các chat ghim, nhóm của đơn đó nằm liền bên dưới, xếp theo số task.
-- Số task hiện trước tên sale, có màu: xanh lá là Edit đã trả, cam là đang làm, tím là đang ở Edit, xám là đang chờ, đỏ là cần kiểm tra.
-- Có tin nhắn mới thì các chat này vẫn giữ nguyên chỗ, xong hết task thì về chỗ bình thường.
+8000008
+- Số task trước tên sale nay biết nháy: nháy mạnh khi có task mới hoặc Edit vừa trả mà bạn chưa xem, nháy nhẹ khi đang làm hoặc còn video chưa giao. Đang ở Edit hoặc đang chờ sale thì đứng yên.
+- Gửi Edit xong, thẻ task vẫn giữ nguyên. Bên dưới có thẻ Edit nhỏ cùng số, nối bằng mũi tên, xem video và gửi sale ngay tại đó.
+- Task đã báo xong mà còn video của Edit: thẻ Edit hiện to như cũ, ô xanh cạnh giờ trong danh sách chat nháy tới khi giao xong.
