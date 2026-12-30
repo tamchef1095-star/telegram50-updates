@@ -1,1 +1,4 @@
-8000010
+8000011
+- Khi phải chọn một trong nhiều task, mỗi task nay nằm trong một khung riêng với số thứ tự to, dễ nhìn.
+- Rê chuột vào task nào thì cả khung đó sáng cam và có dấu tích, bấm một cái là chọn.
+- Bảng "Gửi Edit cho task nào?" ghi thêm số lượng và loại ở đầu dòng để dễ phân biệt.
