@@ -1,4 +1,4 @@
-8000011
-- Khi phải chọn một trong nhiều task, mỗi task nay nằm trong một khung riêng với số thứ tự to, dễ nhìn.
-- Rê chuột vào task nào thì cả khung đó sáng cam và có dấu tích, bấm một cái là chọn.
-- Bảng "Gửi Edit cho task nào?" ghi thêm số lượng và loại ở đầu dòng để dễ phân biệt.
+8000012
+- Hủy task thì app xóa dòng trên Google Sheets, kể cả khi sale sửa đơn giao người khác. Đơn sau ghi vào dòng trống đó.
+- Mạng chập chờn hoặc Sheet đang bận lúc hủy task: app tự thử xóa dòng lại.
+- Hủy task đúng lúc app đang ghi Sheet không còn để sót chữ trên dòng.
