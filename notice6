@@ -1,4 +1,3 @@
-8000012
-- Hủy task thì app xóa dòng trên Google Sheets, kể cả khi sale sửa đơn giao người khác. Đơn sau ghi vào dòng trống đó.
-- Mạng chập chờn hoặc Sheet đang bận lúc hủy task: app tự thử xóa dòng lại.
-- Hủy task đúng lúc app đang ghi Sheet không còn để sót chữ trên dòng.
+8000013
+- Danh sách chat: mỗi nhóm có một gạch dọc riêng bên trái, không còn dính chung với nhóm khác.
+- Các sale của một nhóm nằm trên, nhận task trước ở trên, nhận sau ở dưới, rồi tới nhóm.
