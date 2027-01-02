@@ -2,18 +2,18 @@
 
 Bản tùy biến từ [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), giới hạn phía ứng dụng tối đa 50 tài khoản, Quick Replies và Auto Order (ghi Google Sheets).
 
-**Bản hiện tại: v8.0.13**
+**Bản hiện tại: v8.0.14**
 
-## Tải bộ cài đầy đủ — 8.0.13
+## Tải bộ cài đầy đủ — 8.0.14
 
 Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đầy đủ ứng dụng, không cần cài các bản cũ trước.
 
 | File | Tải xuống |
 | --- | --- |
-| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-8.0.13.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.13/Telegram50Setup-Release-x64-8.0.13.exe) |
-| Bản portable — ZIP | [Telegram50-Release-x64-8.0.13.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.13/Telegram50-Release-x64-8.0.13.zip) |
-| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.13/SHA256SUMS.txt) |
-| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.13/VALIDATION.json) |
+| **Bộ cài Windows x64 — EXE** | [Telegram50Setup-Release-x64-8.0.14.exe](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.14/Telegram50Setup-Release-x64-8.0.14.exe) |
+| Bản portable — ZIP | [Telegram50-Release-x64-8.0.14.zip](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.14/Telegram50-Release-x64-8.0.14.zip) |
+| Mã kiểm tra file | [SHA256SUMS.txt](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.14/SHA256SUMS.txt) |
+| Báo cáo kiểm thử | [VALIDATION.json](https://github.com/tamchef1095-star/telegram50-updates/releases/download/v8.0.14/VALIDATION.json) |
 
 ## Cập nhật
 
@@ -22,9 +22,9 @@ Dùng khi cài lần đầu hoặc cập nhật thủ công. Bộ cài chứa đ
 
 | Phiên bản | Nội dung |
 | --- | --- |
-| **[8.0.13](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.13)** | Danh sách chat: mỗi nhóm một gạch dọc riêng, sale ở trên, nhóm ở dưới. |
+| **[8.0.14](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.14)** | Edit trả nhầm đơn: bỏ video ra rồi chọn lại ở đơn đúng. |
+| [8.0.13](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.13) | Danh sách chat: mỗi nhóm một gạch dọc riêng, sale ở trên, nhóm ở dưới. |
 | [8.0.12](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.12) | Hủy task thì app xóa dòng trên Google Sheets, lỗi mạng thì tự thử lại. |
-| [8.0.11](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v8.0.11) | Bảng chọn task: mỗi task một khung riêng, số thứ tự to. |
 | [7.4.120](https://github.com/tamchef1095-star/telegram50-updates/releases/tag/v7.4.120) | Sale xoá đơn thì task tự huỷ; có bản mới app báo ngay. |
 
 ## Dữ liệu
@@ -37,4 +37,4 @@ Giữ nguyên [LICENSE](LICENSE) và [LEGAL](LEGAL) upstream. Khóa riêng khôn
 
 ## Feed đang dùng
 
-[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **8000013 / 8.0.13**.
+[current6](https://github.com/tamchef1095-star/telegram50-updates/blob/main/current6) hiện cung cấp **8000014 / 8.0.14**.
